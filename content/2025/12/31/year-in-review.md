@@ -19,7 +19,7 @@ date: 2025-12-31T12:00:00+09:00
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">my new gear… / おもちゃとして買ってみたけれど、 Intel N150 が思っていたよりだいぶ速いし NVMe SSD も載っていて、トイレに行って戻ってくる間に Ubuntu のインストールが終わっていた <a href="https://t.co/rf6KggLTv8">pic.twitter.com/rf6KggLTv8</a></p>&mdash; よしだ (@yosida95) <a href="https://twitter.com/yosida95/status/1963541585762623630?ref_src=twsrc%5Etfw">September 4, 2025</a></blockquote>
 
-### Lenovo IdeaPad Flex 3 Chrome
+### Lenovo IdeaPad Flex 3 Chrome {id=chromebook}
 
 ChromeOS デバイスに触ってみたくて買った。 ChromeOS は2012年くらいからなんとなく気になっていたけれど、 GIGA スクール構想で広く使われるようになって興味を増した。
 

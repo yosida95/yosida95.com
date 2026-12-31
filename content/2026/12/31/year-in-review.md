@@ -24,7 +24,7 @@ date: 2026-12-31T12:00:00+09:00
 
 ### ThinkCentre M720s Small
 
-中古の ThinkCentre M720s Small を 17,200 円で買った。去年、中古の Lenovo IdeaPad Flex 3 Chrome を買ってから、中古品を買うことに対する忌避感が薄れた気がする。中古の I350-T2 も買って、この ThinkCentre に載せている。
+中古の ThinkCentre M720s Small を 17,200 円で買った。去年、中古の [Lenovo IdeaPad Flex 3 Chrome を買って](/2025/12/31/year-in-review.html#chromebook) から、中古品を買うことに対する忌避感が薄れた気がする。中古の I350-T2 も買って、この ThinkCentre に載せている。
 
 Debian に Kea DHCP や Unbound 、 Tailscale subnet router などを入れて素朴なルータとし、自宅の Edgerouter ER-X を置き換えた。オーバースペック。2019年2月からずっと ER-X を使ってきたけれど、 EdgeOS の機能に対する細かい不安や、 Ubiquiti が UniFi に重心を置く中での継続性に対する懸念が年々蓄積されていた。
 
@@ -55,8 +55,8 @@ Debian に Kea DHCP や Unbound 、 Tailscale subnet router などを入れて�
 滅多に買わないものとしては、ほかに UPS 、ラベルプリンター、シュレッダーなども買った。
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">UPS のバッテリ交換ブザーが3時間くらいの間隔で鳴るせいで睡眠を破壊された　説明書にはブザーを止めたら次は4週間後だと書いてあるのに……　仕方がないのでブザー機能を無効化したけれど、次回交換時に気づけずにおしまいになる未来しか見えない</p>&mdash; よしだ (@yosida95) <a href="https://x.com/yosida95/status/2073993062951645670?ref_src=twsrc%5Etfw">July 6, 2026</a></blockquote>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">brother のラベルプリンター P-TOUCH CUBE 、無印良品のメイクボックス 1/2 に入れるとピッタリだった https://t.co/B4K6RaxjYD</p>&mdash; よしだ (@yosida95) <a href="https://x.com/yosida95/status/2112053189239623952?ref_src=twsrc%5Etfw">October 19, 2026</a></blockquote>
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">7月に続いて別の UPS のバッテリー交換アラートが出たんだけれど、2013年に買った本体がもうとっくに交換時期なので本体ごと替えた　この1ヶ月、パソコンやら液晶ディスプレイやらラベルプリンターやらを買っていたところに UPS まで買ってしまったので素寒貧</p>&mdash; よしだ (@yosida95) <a href="https://x.com/yosida95/status/2095417226887409732?ref_src=twsrc%5Etfw">September 3, 2026</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">brother のラベルプリンター P-TOUCH CUBE 、無印良品のメイクボックス 1/2 に入れるとピッタリだった https://t.co/B4K6RaxjYD</p>&mdash; よしだ (@yosida95) <a href="https://x.com/yosida95/status/2112053189239623952?ref_src=twsrc%5Etfw">October 19, 2026</a></blockquote>
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">中学一年の時におこづかいで買ってから使い続けてきた電動シュレッダーを買い換えた　クレジットカードも裁断できて便利</p>&mdash; よしだ (@yosida95) <a href="https://x.com/yosida95/status/2134880330318496178?ref_src=twsrc%5Etfw">December 21, 2026</a></blockquote>
 
 
@@ -82,7 +82,7 @@ Debian に Kea DHCP や Unbound 、 Tailscale subnet router などを入れて�
 
 ## ことし寄付した先
 
-ことし寄付した先は次の 4 団体です。
+ことし寄付した先は次の 4 団体だった。
 
 ### 南極観測70周年記念募金
 
