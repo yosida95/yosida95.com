@@ -11,7 +11,7 @@ date: 2025-12-31T12:00:00+09:00
 
 ことしはパソコンを3台買った。
 
-### GMKTec NucBox G3 Plus
+### GMKTec NucBox G3 Plus {id=nuc-box}
 
 いわゆるミニ PC を初めて買ったみた。 Intel N150 と NVMe SSD が思いのほか快適で、 Ubuntu のインストールはトイレに行っている間に終わるし、 Docker も問題なく動く。
 
