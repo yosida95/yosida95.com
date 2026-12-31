@@ -14,7 +14,6 @@
     "autoprefixer": "^10.4.16",
     "common-tags": "^1.8.2",
     "cssnano": "^7.1.2",
-    "html-validate": "^10.4.0",
     "htmlnano": "^2.1.2",
     "markdown-it": "^14.3.0",
     "markdown-it-attrs": "^5.0.1",
@@ -26,9 +25,10 @@
     "strftime": "^0.10.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.1",
-    "stylelint": "^16.21.0",
-    "stylelint-config-standard": "^38.0.0"
+    "@biomejs/biome": "2.6.12",
+    "html-validate": "^11.30.0",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0"
   },
   "browserslist": [
     "defaults and fully supports es6-module",

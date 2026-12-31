@@ -19,13 +19,13 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true
+      "preset": "recommended"
     }
   },
   "assist": {
     "enabled": true,
     "actions": {
-      "recommended": true,
+      "preset": "recommended",
       "source": {
         "organizeImports": "on",
         "useSortedProperties": "on"
@@ -54,7 +54,7 @@
       "linter": {
         "enabled": true,
         "rules": {
-          "recommended": true,
+          "preset": "recommended",
           "suspicious": {
             "noRedundantUseStrict": "off"
           }
