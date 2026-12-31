@@ -17,43 +17,41 @@ permalink: /resume/
 
 ### Backend Engineer, [Gehirn Inc](https://www.gehirn.co.jp/)
 
-Period:
-: - Apr 2014 - Present
-  - Aug 2013 - Mar 2014 (Part-time during I was a high school student)
-
-Location:
-
-: Tokyo, JP
+<dl>
+  <dt>Period:</dt>
+  <dd>
+    <ul>
+      <li>Apr 2014 - Present</li>
+      <li>Aug 2013 - Mar 2014 (Part-time during I was a high school student)</li>
+    </ul>
+  </dd>
+  <dt>Location:</dt>
+  <dd>Tokyo, JP</dd>
+</dl>
 
 ### Programmer, [ZETA INC](https://zeta.jpn.com/)
 
-Period:
-
-: Oct 2012 - Jul 2013 (Part-time)
-
-Location:
-
-: Tokyo, JP
-
-Keywords:
-
-: Access analysis, Web, Python, Pyramid, Oracle Database, MySQL
+<dl>
+  <dt>Period:</dt>
+  <dd>Oct 2012 - Jul 2013 (Part-time)</dd>
+  <dt>Location:</dt>
+  <dd>Tokyo, JP</dd>
+  <dt>Keywords:</dt>
+  <dd>Access analysis, Web, Python, Pyramid, Oracle Database, MySQL</dd>
+</dl>
 
 Responsible for developing a new product for access and marketing effeciency analysis.
 
 ### Programmer, [Decoo, Inc](https://decoo.co.jp/)
 
-Period:
-
-: Aug 2012 (Part-time)
-
-Location:
-
-: Tokyo, JP
-
-Keywords:
-
-: Titanium Mobile, WebView, JavaScript, Billing
+<dl>
+  <dt>Period:</dt>
+  <dd>Aug 2012 (Part-time)</dd>
+  <dt>Location:</dt>
+  <dd>Tokyo, JP</dd>
+  <dt>Keywords:</dt>
+  <dd>Titanium Mobile, WebView, JavaScript, Billing</dd>
+</dl>
 
 Responsible for developing iOS/Android apps with Titanium Mobile.
 Especially developing an unified abstraction layer of in-app billing for both OSes in JavaScript

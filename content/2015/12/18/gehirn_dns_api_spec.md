@@ -98,17 +98,14 @@ API を用いて行える操作は以下に示すとおりです。
 
 #### ゾーンの作成
 
-Path
-
-: `/zones`
-
-HTTP Verb
-
-: POST
-
-Request Body
-
-: 必要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>POST</dd>
+  <dt>Request Body</dt>
+  <dd>必要</dd>
+</dl>
 
 **リクエスト例**
 
@@ -148,45 +145,36 @@ Content-Length: 388
 
 #### ゾーンのリストの取得
 
-Path
-
-: `/zones`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### ゾーンの取得
 
-Path
-
-: `/zones/:zone_id`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### ゾーンの削除
 
-Path
-
-: `/zones/:zone_id`
-
-HTTP Verb
-
-: DELETE
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>DELETE</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 ### バージョン
 
@@ -220,17 +208,14 @@ Request Body
 
 #### バージョンの作成
 
-Path
-
-: `/zones/:zone_id/versions`
-
-HTTP Verb
-
-: POST
-
-Request Body
-
-: 必要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>POST</dd>
+  <dt>Request Body</dt>
+  <dd>必要</dd>
+</dl>
 
 **リクエスト例**
 
@@ -265,59 +250,47 @@ Content-Length: 218
 
 #### バージョンリストの取得
 
-Path
-
-: `/zones/:zone_id/versions`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### バージョンの取得
 
-Path
-
-: `/zones/:zone_id/versions/:version_id`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### バージョンの編集
 
-Path
-
-: `/zones/:zone_id/versions/:version_id`
-
-HTTP Verb
-
-: PUT
-
-Request Body
-
-: 必要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>PUT</dd>
+  <dt>Request Body</dt>
+  <dd>必要</dd>
+</dl>
 
 #### バージョンの削除
 
-Path
-
-: `/zones/:zone_id/versions/:version_id`
-
-HTTP Verb
-
-: DELETE
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>DELETE</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 ### レコードセット
 
@@ -440,17 +413,14 @@ Request Body
 
 #### レコードセットの作成
 
-Path
-
-: `/zones/:zone_id/versions/:version_id/records`
-
-HTTP Verb
-
-: POST
-
-Request Body
-
-: 必要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id/records</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>POST</dd>
+  <dt>Request Body</dt>
+  <dd>必要</dd>
+</dl>
 
 **リクエスト例**
 
@@ -504,59 +474,47 @@ Content-Length: 218
 
 #### レコードセットリストの取得
 
-Path
-
-: `/zones/:zone_id/versions/:version_id/records`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id/records</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### レコードセットの取得
 
-Path
-
-: `/zones/:zone_id/versions/:version_id/records/:record_id`
-
-HTTP Verb
-
-: GET
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id/records/:record_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>GET</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 #### レコードセットの編集
 
-Path
-
-: `/zones/:zone_id/versions/:version_id/records/:record_id`
-
-HTTP Verb
-
-: PUT
-
-Request Body
-
-: 必要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id/records/:record_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>PUT</dd>
+  <dt>Request Body</dt>
+  <dd>必要</dd>
+</dl>
 
 #### レコードセットの削除
 
-Path
-
-: `/zones/:zone_id/versions/:version_id/records/:record_id`
-
-HTTP Verb
-
-: DELETE
-
-Request Body
-
-: 不要
+<dl>
+  <dt>Path</dt>
+  <dd><code>/zones/:zone_id/versions/:version_id/records/:record_id</code></dd>
+  <dt>HTTP Verb</dt>
+  <dd>DELETE</dd>
+  <dt>Request Body</dt>
+  <dd>不要</dd>
+</dl>
 
 [gehirn dns]: https://www.gehirn.jp/gis/dns.html
 [gehirn web services api documentation]: https://support.gehirn.jp/apidocs/
